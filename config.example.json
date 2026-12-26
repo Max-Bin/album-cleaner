@@ -1,0 +1,15 @@
+{
+  "ai": {
+    "base_url": "http://localhost:11434/v1",
+    "model": "your-vision-model",
+    "api_key_env": "ALBUM_CLEANER_API_KEY",
+    "extra_body": {}
+  },
+  "root_folder": "Album Cleaner",
+  "exclude_albums": [],
+  "ignore_albums": [],
+  "ocr_languages": ["en-US"],
+  "screenshot_days": 180,
+  "home": null,
+  "home_radius_km": 50
+}
